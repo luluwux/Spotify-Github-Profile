@@ -152,4 +152,12 @@ If you found this project helpful, please consider leaving a 🌟 star. Thank yo
 <img src="https://spotify-github-profile.onrender.com/card?uid=31lmzhpy2migtudcggvvnrrth73y&theme=elite" alt="Elite Theme Preview"/\>
 </p\>
 
+- [My Discord Profile](https://discord.com/users/852103749228036136)
 
+- If you find any errors, you can contact luppux
+<br> </br>
+<p align="center">
+  <a href="https://discord.gg/luppux" target="_blank">
+    <img src="https://api.weblutions.com/discord/invite/luppux/" alt="Discord Banner">
+  </a>
+</p>
