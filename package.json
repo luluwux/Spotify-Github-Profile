@@ -1,0 +1,33 @@
+{
+  "name": "spotify-readme",
+  "version": "1.0.0",
+  "description": "Dynamically generate a Spotify now-playing card for your GitHub profile.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts"
+  },
+  "keywords": [
+    "spotify",
+    "github",
+    "profile",
+    "readme",
+    "svg"
+  ],
+  "author": "Lulushu",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "fastify": "^4.26.2",
+    "ioredis": "^5.4.1",
+    "moment": "^2.30.1",
+    "node-fetch": "^2.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.25",
+    "@types/node-fetch": "^2.6.11",
+    "tsx": "^4.7.1",
+    "typescript": "^5.4.2"
+  }
+}
